@@ -7,6 +7,32 @@ We're creating a web application for a unicorn ride-sharing service called Wild 
 
 The app will let you create an account and log in, then request a ride by clicking on a map (powered by ArcGIS).  The code can also be extended to build out more functionality.
 
+## Repository Contents
+
+This repository holds the static front-end site for Wild Rydes:
+
+- `index.html` - home page
+- `unicorns.html` - meet the unicorns page
+- `investors.html` - investors page
+- `faq.html` - frequently asked questions
+- `apply.html` - application page
+- `register.html` - account registration page
+- `signin.html` - sign-in page
+- `verify.html` - account verification page
+- `ride.html` - ride request page (map-based pickup)
+- `css/`, `js/`, `images/`, `fonts/` - stylesheets, scripts, and site assets
+- `favicon.ico`, `robots.txt` - site icon and crawler rules
+
+## Running the Site Locally
+
+The pages are static HTML, so any static file server works. From the repository root, for example:
+
+```bash
+python3 -m http.server 8000
+```
+
+Then open `http://localhost:8000/index.html`. Note that sign-in, registration, and ride requests depend on the AWS backend (Cognito, API Gateway, Lambda, and DynamoDB) described above, so those flows need the backend deployed and configured to work end to end.
+
 ## Cost
 All services used are eligible for the [AWS Free Tier](https://aws.amazon.com/free/).  Outside of the Free Tier, there may be small charges associated with building the app (less than $1 USD), but charges will continue to incur if you leave the app running.  Please see the end of the YouTube video for instructions on how to delete all resources used in the video.
 
